@@ -7,20 +7,20 @@
   "type": "module",
   "main": "server.ts",
   "scripts": {
-    "dev": "tsx --watch server.ts"
+    "dev": "tsx --env-file=.env --watch server.ts"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/mongoose": "^5.11.96",
+    "@types/morgan": "^1.9.10",
     "@types/node": "^25.8.0",
+    "morgan": "^1.10.1",
     "tsx": "^4.22.1",
     "typescript": "^6.0.3"
   },
   "dependencies": {
-    "@types/morgan": "^1.9.10",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
-    "mongoose": "^9.6.2",
-    "morgan": "^1.10.1"
+    "mongoose": "^9.6.2"
   }
 }
